@@ -4,7 +4,7 @@ set -euo pipefail
 export XDG_DATA_HOME="${XDG_DATA_HOME:-/root/project-data}"
 
 WORKSPACE_DIR="${WORKSPACE_DIR:-/root/project-data/workspace}"
-OPENCODE_SERVER_COMMAND="${OPENCODE_SERVER_COMMAND:-web}"
+OPENCODE_SERVER_COMMAND="${OPENCODE_SERVER_COMMAND:-serve}"
 OPENCODE_DATA_DIR="${XDG_DATA_HOME}/opencode"
 OPENCODE_CONFIG_DIR="${XDG_CONFIG_HOME:-/root/.config}/opencode"
 AUTH_FILE="${OPENCODE_DATA_DIR}/auth.json"
